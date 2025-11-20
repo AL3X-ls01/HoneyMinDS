@@ -1,0 +1,4 @@
+[Thu Nov 20 07:59:27.806726 2025] [mpm_event:notice] [pid 29:tid 127267619404864] AH00489: Apache/2.4.41 (Ubuntu) configured -- resuming normal operations
+[Thu Nov 20 07:59:27.807699 2025] [core:notice] [pid 29:tid 127267619404864] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Thu Nov 20 08:15:40.901972 2025] [mpm_event:notice] [pid 29:tid 135611153173568] AH00489: Apache/2.4.41 (Ubuntu) configured -- resuming normal operations
+[Thu Nov 20 08:15:40.902964 2025] [core:notice] [pid 29:tid 135611153173568] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'

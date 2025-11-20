@@ -1,0 +1,37 @@
+2025-11-20 07:59:26,591 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-11-20 07:59:26,592 INFO Included extra file "/etc/supervisor/conf.d/supervisord.conf" during parsing
+2025-11-20 07:59:26,646 INFO RPC interface 'supervisor' initialized
+2025-11-20 07:59:26,647 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2025-11-20 07:59:26,648 INFO supervisord started with pid 1
+2025-11-20 07:59:27,658 INFO spawned: 'apache2' with pid 17
+2025-11-20 07:59:27,669 INFO spawned: 'postgres' with pid 19
+2025-11-20 07:59:27,682 INFO spawned: 'rsyslog' with pid 23
+2025-11-20 07:59:27,696 INFO spawned: 'sshd' with pid 28
+2025-11-20 07:59:27,708 INFO spawned: 'vsftpd' with pid 32
+2025-11-20 07:59:28,832 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 07:59:28,833 INFO success: postgres entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 07:59:28,834 INFO success: rsyslog entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 07:59:28,835 INFO success: sshd entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 07:59:28,836 INFO success: vsftpd entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 08:15:28,673 WARN received SIGTERM indicating exit request
+2025-11-20 08:15:28,675 INFO waiting for apache2, postgres, rsyslog, sshd, vsftpd to die
+2025-11-20 08:15:28,677 INFO stopped: vsftpd (terminated by SIGTERM)
+2025-11-20 08:15:28,683 INFO stopped: sshd (exit status 0)
+2025-11-20 08:15:28,692 INFO stopped: rsyslog (exit status 0)
+2025-11-20 08:15:28,771 INFO stopped: postgres (exit status 0)
+2025-11-20 08:15:28,775 INFO stopped: apache2 (terminated by SIGTERM)
+2025-11-20 08:15:39,655 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-11-20 08:15:39,656 INFO Included extra file "/etc/supervisor/conf.d/supervisord.conf" during parsing
+2025-11-20 08:15:39,750 INFO RPC interface 'supervisor' initialized
+2025-11-20 08:15:39,751 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2025-11-20 08:15:39,752 INFO supervisord started with pid 1
+2025-11-20 08:15:40,762 INFO spawned: 'apache2' with pid 17
+2025-11-20 08:15:40,775 INFO spawned: 'postgres' with pid 19
+2025-11-20 08:15:40,789 INFO spawned: 'rsyslog' with pid 24
+2025-11-20 08:15:40,809 INFO spawned: 'sshd' with pid 28
+2025-11-20 08:15:40,825 INFO spawned: 'vsftpd' with pid 32
+2025-11-20 08:15:41,941 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 08:15:41,942 INFO success: postgres entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 08:15:41,943 INFO success: rsyslog entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 08:15:41,943 INFO success: sshd entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-11-20 08:15:41,944 INFO success: vsftpd entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

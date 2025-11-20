@@ -1,0 +1,6 @@
+2025-11-20 08:15:40.848 UTC [19] LOG:  starting PostgreSQL 12.22 (Ubuntu 12.22-0ubuntu0.20.04.4) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0, 64-bit
+2025-11-20 08:15:40.849 UTC [19] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2025-11-20 08:15:40.849 UTC [19] LOG:  listening on IPv6 address "::", port 5432
+2025-11-20 08:15:40.860 UTC [19] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2025-11-20 08:15:40.913 UTC [89] LOG:  database system was shut down at 2025-11-20 08:15:15 UTC
+2025-11-20 08:15:40.939 UTC [19] LOG:  database system is ready to accept connections

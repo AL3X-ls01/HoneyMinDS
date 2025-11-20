@@ -1,0 +1,10 @@
+Nov 20 07:59:27 788290be6f47 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Nov 20 07:59:27 788290be6f47 rsyslogd: activation of module imklog failed [v8.2001.0 try https://www.rsyslog.com/e/2145 ]
+Nov 20 07:59:27 788290be6f47 rsyslogd: rsyslogd's groupid changed to 107
+Nov 20 07:59:27 788290be6f47 rsyslogd: rsyslogd's userid changed to 105
+Nov 20 07:59:27 788290be6f47 rsyslogd: [origin software="rsyslogd" swVersion="8.2001.0" x-pid="23" x-info="https://www.rsyslog.com"] start
+Nov 20 08:15:40 99053c71207b rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Nov 20 08:15:40 99053c71207b rsyslogd: activation of module imklog failed [v8.2001.0 try https://www.rsyslog.com/e/2145 ]
+Nov 20 08:15:40 99053c71207b rsyslogd: rsyslogd's groupid changed to 107
+Nov 20 08:15:40 99053c71207b rsyslogd: rsyslogd's userid changed to 105
+Nov 20 08:15:40 99053c71207b rsyslogd: [origin software="rsyslogd" swVersion="8.2001.0" x-pid="24" x-info="https://www.rsyslog.com"] start

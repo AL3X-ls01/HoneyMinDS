@@ -1,0 +1,5 @@
+Nov 20 07:59:27 788290be6f47 sshd[28]: Server listening on 0.0.0.0 port 22.
+Nov 20 07:59:27 788290be6f47 sshd[28]: Server listening on :: port 22.
+Nov 20 08:15:28 788290be6f47 sshd[28]: Received signal 15; terminating.
+Nov 20 08:15:40 99053c71207b sshd[28]: Server listening on 0.0.0.0 port 22.
+Nov 20 08:15:40 99053c71207b sshd[28]: Server listening on :: port 22.

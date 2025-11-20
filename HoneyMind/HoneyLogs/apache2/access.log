@@ -1,0 +1,5 @@
+172.17.0.1 - - [20/Nov/2025:08:08:41 +0000] "GET / HTTP/1.1" 200 697 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+172.17.0.1 - - [20/Nov/2025:08:08:41 +0000] "GET /favicon.ico HTTP/1.1" 404 487 "http://localhost/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+172.17.0.1 - - [20/Nov/2025:08:09:36 +0000] "-" 408 0 "-" "-"
+172.17.0.1 - - [20/Nov/2025:08:15:57 +0000] "GET / HTTP/1.1" 200 688 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+172.17.0.1 - - [20/Nov/2025:08:16:54 +0000] "-" 408 0 "-" "-"
