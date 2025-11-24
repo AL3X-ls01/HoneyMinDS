@@ -4,8 +4,17 @@ LABEL author="HoneyMind Project - CTF Edition"
 ENV DEBIAN_FRONTEND=noninteractive
 
 # 1. INSTALACIÓN
-RUN apt-get update && apt-get install -y \
-    openssh-server vsftpd apache2 postgresql supervisor sudo nano rsyslog
+# Paso 1: Actualizar
+RUN apt-get update
+
+# Paso 2: Instalar herramientas base (mas ligeras)
+RUN apt-get install -y sudo nano rsyslog supervisor
+
+# Paso 3: Instalar servicios pesados (uno por uno para guardar progreso)
+RUN apt-get install -y openssh-server
+RUN apt-get install -y vsftpd
+RUN apt-get install -y apache2
+RUN apt-get install -y postgresql
 
 # 2. CONFIGURACIONES BASE
 RUN mkdir /var/run/sshd
@@ -42,4 +51,5 @@ RUN chmod +x /boot.sh
 EXPOSE 21 22 80 5432
 
 # En lugar de iniciar supervisor directo, iniciamos nuestro script de arranque
+
 CMD ["/boot.sh"]
